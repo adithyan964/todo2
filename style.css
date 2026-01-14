@@ -1,0 +1,14 @@
+h1{color: darkred;
+   background-color: coral;
+   text-align: justify;
+font-size: 50px;
+font-weight: 60;}
+p{color: rgb(0, 255, 4);text-align: justify;font-size: 20px;font-style:italic;
+font-family:'Times New Roman', Times, serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+text-decoration-line: underline;
+text-decoration-style: dotted;
+background-image:url(gg.webp) ;
+background-repeat: no-repeat;
+background-position: center;}
+h2{background-color: aliceblue;}
+img{text-align: center;}

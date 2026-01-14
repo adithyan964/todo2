@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DOM QUESTION</h1>
+    <P id="P">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda ab quaerat accusamus. Quisquam explicabo dicta quia a blanditiis quas enim ratione, rem laboriosam expedita? Molestias voluptas veniam commodi et animi.</P>
+    <button onclick="dark()">dark theme</button>
+    <button onclick="light()">light theme</button>
+    <button onclick="show()">show</button>
+    <button onclick="hide()">hide</button>
+
+    <script>
+
+        let dark=()=>{
+            document.body.style.backgroundColor='black'
+            document.body.style.color='white'
+        }
+        let light=()=>{
+            document.body.style.backgroundColor='white'
+            document.body.style.color='black'
+        }
+          let show = () => {
+            let eles = document.getElementById('P');
+            eles.style.display = 'block';
+        }
+
+        let hide = () => {
+            let eles = document.getElementById('P');
+            eles.style.display = 'none';
+        }
+
+    </script>
+</body>
+</html>
